@@ -1,4 +1,4 @@
-# AI 공통 기억 (Master Context)
+﻿# AI 공통 기억 (Master Context)
 
 이 파일은 ChatGPT와 Gemini가 사용자의 정보를 공유하기 위한 기준 문서다.
 
@@ -125,3 +125,18 @@ https://github.com/JiPang22/my-ai-memory
 - PowerShell 프로필(`$PROFILE`)에 `mempush` 함수 등록 완료.
 - 로컬 클론 경로: `C:\Users\hee4\my-ai-memory`.
 - 주의: 사용 종료 후 공용/타인 PC 내 클론 폴더 및 프로필 정리 여부 확인.
+
+<!-- AI_SYNC_RULES_START -->
+## AI 공통 기억 동기화 운영 규칙
+
+- 마스터 저장소: https://raw.githubusercontent.com/JiPang22/my-ai-memory/main/MEMORY.md
+- GitHub MEMORY.md를 모든 AI가 공유하는 원본으로 사용한다.
+- 각 AI의 내장 메모리는 실행용 복사본이다.
+- 사용자가 "큐"라고 입력하면 GitHub 원본 전체를 다시 읽고 컨텍스트를 갱신한다.
+- 동기화 시 핵심 변경 사항을 3줄 이내로 요약한다.
+- 읽기에 실패하면 동기화 실패를 명시한다.
+- 기록 충돌 시 최신 MEMORY.md를 우선한다.
+- 사용자의 최신 직접 지시는 기존 기록보다 우선한다.
+- 모든 AI는 사용자 환경, 선호도, 학습 및 프로젝트 진행 상황을 실제 응답에 반영한다.
+<!-- AI_SYNC_RULES_END -->
+
