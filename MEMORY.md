@@ -117,3 +117,11 @@ https://github.com/JiPang22/my-ai-memory
 - 불필요한 이론과 장황한 설명을 줄인다.
 - 모르는 내용은 추측하지 않고 확인한다.
 - 장기 프로젝트는 진행 상황을 이어서 관리한다.
+
+## 9. 임시 작업 환경 (2026-12-29)
+
+- 임시로 타인 PC(Windows 10) 사용 중.
+- Git for Windows 2.56.1.2 설치 (`C:\Program Files\Git\cmd\git.exe`).
+- PowerShell 프로필(`$PROFILE`)에 `mempush` 함수 등록 완료.
+- 로컬 클론 경로: `C:\Users\hee4\my-ai-memory`.
+- 주의: 사용 종료 후 공용/타인 PC 내 클론 폴더 및 프로필 정리 여부 확인.
