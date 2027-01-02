@@ -130,6 +130,7 @@ https://github.com/JiPang22/my-ai-memory
 ## AI 공통 기억 동기화 운영 규칙
 
 - 마스터 저장소: https://raw.githubusercontent.com/JiPang22/my-ai-memory/main/MEMORY.md
+- ChatGPT에서 '큐' 동기화 시 연결된 GitHub 플러그인의 fetch_file로 저장소의 최신 MEMORY.md를 우선 읽는다. 플러그인 접근이 불가능할 때 Raw URL을 대체 경로로 사용한다.
 - GitHub MEMORY.md를 모든 AI가 공유하는 원본으로 사용한다.
 - 각 AI의 내장 메모리는 실행용 복사본이다.
 - 사용자가 "큐"라고 입력하면 GitHub 원본 전체를 다시 읽고 컨텍스트를 갱신한다.
